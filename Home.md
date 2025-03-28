@@ -23,4 +23,4 @@ Portal JB is a platform designed to connect contributors and sponsors in the Pol
 
 ## Status
 
-This project is currently in active development. Check the [Installation Guide](Installation-Guide) to set up a local development environment.
+This project is currently in active development. Check the [Installation Guide](Backend-Installation-Guide) to set up a local development environment.
