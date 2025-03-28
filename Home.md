@@ -1,4 +1,3 @@
-```markdown
 # Portal JB Project Wiki
 
 Welcome to the Portal JB project wiki! This wiki contains comprehensive documentation for both users and developers.
@@ -25,4 +24,3 @@ Portal JB is a platform designed to connect contributors and sponsors in the Pol
 ## Status
 
 This project is currently in active development. Check the [Installation Guide](Installation-Guide) to set up a local development environment.
-```
