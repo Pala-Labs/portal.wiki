@@ -2,7 +2,7 @@
 
 <div align="center">
   
-[Portal Project](domain_incoming) | [Pala Labs Wesbite](http://www.palalabs.org) | [GitHub Repository](https://github.com/Pala-Labs/portal)
+[Portal Website](domain_incoming) | [Pala Labs Wesbite](http://www.palalabs.org) | [GitHub Repository](https://github.com/Pala-Labs/portal)
 
 
 
