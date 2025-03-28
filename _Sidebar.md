@@ -1,6 +1,6 @@
 * [Home](Home)
 * [Project Overview](Project-Overview)
-* [Installation Guide](Installation-Guide)
+* [Backend Installation Guide](Backend-Installation-Guide)
 * API Documentation
   * [Overview](API-Documentation)
   * [Task Endpoints](Task-Endpoints)
