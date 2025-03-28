@@ -11,15 +11,15 @@ This page provides instructions for setting up the Portal JB Platform for develo
 ## Backend Installation
 
 Clone the repository:
-```bash
+```
 git clone https://github.com/yourusername/portal-jb-backend.git
 cd portal-jb-backend
-```bash
+```
 
 Install dependencies:
-```bash
+```
 npm install
-```bash
+```
 
 Create a .env file in the root directory with the following variables:
 ```bash
