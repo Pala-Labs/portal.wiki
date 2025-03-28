@@ -1,6 +1,6 @@
-# Portal JB Project Wiki
+# Portal Project Wiki
 
-Welcome to the Portal JB project wiki! This wiki contains comprehensive documentation for both users and developers.
+Welcome to the Portal project wiki! This wiki contains comprehensive documentation for both users and developers.
 
 ## Quick Navigation
 
