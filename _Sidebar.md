@@ -1,7 +1,7 @@
 * [Home](Home)
 * [Project Overview](Project-Overview)
 * [Backend Installation Guide](Backend-Installation-Guide)
-* API Documentation(API-Documentation)
+* [API Documentation](API-Documentation)
   * [Task Endpoints](Task-Endpoints)
   * [Submission Endpoints](Submission-Endpoints)
   * [Contributor Endpoints](Contributor-Endpoints)
