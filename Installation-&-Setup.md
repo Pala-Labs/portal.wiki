@@ -22,13 +22,13 @@ npm install
 ```
 
 Create a .env file in the root directory with the following variables:
-```bash
+```
 MONGODB_URI=your_mongodb_connection_string
 PORT=3000
 NODE_ENV=development
-```bash
+```
 
 Start the server:
-```bash
+```
 npm start
-```bash
+```
