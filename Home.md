@@ -5,7 +5,7 @@ Welcome to the Portal project wiki! This wiki contains comprehensive documentati
 ## Quick Navigation
 
 - [Project Overview](Project-Overview) - Learn about the mission and vision of Portal JB
-- [Installation Guide](Installation-Guide) - Set up the project locally
+- [Installation Guide](Backend-Installation-Guide) - Set up the project locally
 - [API Documentation](API-Documentation) - Explore available API endpoints
 - [Database Structure](Database-Structure) - Understand the database design
 - [Developer Guide](Developer-Guide) - Guidelines for contributors
